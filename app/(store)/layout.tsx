@@ -1,4 +1,6 @@
 import { Navbar } from "@/components/layout/navbar";
+import { Footer } from "@/components/layout/footer";
+import { FloatingSupport } from "@/components/layout/floating-support";
 
 export default function StoreLayout({
   children,
@@ -9,6 +11,8 @@ export default function StoreLayout({
     <>
       <Navbar />
       <main className="flex-1 flex flex-col">{children}</main>
+      <Footer />
+      <FloatingSupport />
     </>
   );
 }
